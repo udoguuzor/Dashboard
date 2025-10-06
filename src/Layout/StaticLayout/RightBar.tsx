@@ -84,11 +84,12 @@ const RightBar: React.FC = () => {
 
       {/* Calendar Grid */}
       <div className="grid grid-cols-7 gap-0.5 mb-3">
-        {dayNames.map(day => (
-          <div key={day} className="text-center font-semibold text-[#767278] py-1 text-[10px]">
-            {day}
-          </div>
-        ))}
+       {dayNames.map((day, index) => (
+  <div key={`${day}-${index}`} className="text-center font-semibold text-[#767278] py-1 text-[10px]">
+    {day}
+  </div>
+))}
+
         
         {days.map((day, i) => 
           day ? (

@@ -1,12 +1,16 @@
-import AllScreen from "./AllScreen"
+import { BrowserRouter } from "react-router-dom";
+import AllScreen from "./AllScreen";
+import "./index.css"
 
+function App() {
+  return (
 
-const App:React.FC = () =>{
-  return(
-    <div className="">
-    <AllScreen/>
+    <div>
+      <BrowserRouter>
+      <AllScreen />
+    </BrowserRouter>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
